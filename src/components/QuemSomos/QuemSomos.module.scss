@@ -11,18 +11,20 @@
 
 .boxTextoQuemSomos {
     width: 42%;
-    height: 75vh;
+    height: 50vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+
+        h2 {
+        color: #205691;
+        font-size: 2rem;
+        width: 70%;
+    }
+        p{
+        font-size: 1.5rem;
+        width: 85%;
+    }
 }
 
-h2 {
-    color: #205691;
-    font-size: 2rem;
-    width: 70%;
-}
-p{
-    font-size: 1.5rem;
-        width: 85%;
-}
+
