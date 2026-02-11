@@ -3,31 +3,37 @@ import styles from './Perfil.module.scss'
 
 function Perfil() {
     return (
-        <section className={styles.containerTelaPerfil}>
-            <article>
-                <img src={ImgPerfil} alt="imagem de perfil" />
-                <div className={styles.cardInfo}>
-                    <h2>Alex Sandro Vulf</h2>
-                    <h3>Voluntario Ativo</h3>
+        <section className={styles.container}>
+            <article className={styles.card}>
+                <div className={styles.avatar}>
+                    <img src={ImgPerfil} alt="Foto de perfil do voluntário" />
+                </div>
 
-                    <p className={styles.paragrafo}>Apaixonado por fazer a diferença na comunidade. Acredito que pequenas ações podem transformar vidas e estou sempre em busca de novas oportunidades para ajudar.</p>
-                    
-                    <address>
-                        <p>Indaiatuba - SP</p>
-                        <p>alex@alex.com</p>
-                        <p>Membro desde Janeiro de 2024</p>
+                <div className={styles.info}>
+                    <h2>Alex Sandro Vulf</h2>
+                    <h3>Voluntário Ativo</h3>
+
+                    <p className={styles.bio}>
+                        Apaixonado por fazer a diferença na comunidade. Acredito que pequenas ações
+                        podem transformar vidas e estou sempre em busca de novas oportunidades para ajudar.
+                    </p>
+
+                    <address className={styles.meta}>
+                        <span>Indaiatuba - SP</span>
+                        <span>alex@alex.com</span>
+                        <span>Membro desde Janeiro de 2024</span>
                     </address>
 
-                    <ul className={styles.listInteresses}>
-                        <li> Educação</li>
+                    <ul className={styles.tags}>
+                        <li>Educação</li>
                         <li>Meio Ambiente</li>
                         <li>Assistência Social</li>
-                        <li>Programador</li>
+                        <li>Programação</li>
                     </ul>
-
                 </div>
             </article>
         </section>
     )
 }
+
 export default Perfil

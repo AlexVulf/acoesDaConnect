@@ -1,67 +1,109 @@
-.containerTelaPerfil {
-    height: 80vh;
+.container {
     display: flex;
     justify-content: center;
-    align-items: center;
-    article {
-        border: solid #EFEEEA;
-        border-radius: 16px;
-        height: 50vh;
-        display: flex;
-        justify-content: space-evenly;
-        align-items: center;
-        img {
-        height: 30vh;
-        border-radius: 100%;
-        border: solid #00AAFF 5px;
+    padding: 4rem 2rem;
+}
 
-    } 
+/* CARD */
+.card {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+
+    max-width: 900px;
+    width: 100%;
+
+    padding: 2rem 3rem;
+
+    border: 1px solid #efeeea;
+    border-radius: 16px;
+    background-color: #fff;
+}
+
+/* AVATAR */
+.avatar {
+    flex-shrink: 0;
+
+    img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #00aaff;
     }
 }
-.cardInfo {
-    border: solid green;
-    width: 60%;
+
+/* INFO */
+.info {
     display: flex;
     flex-direction: column;
-    justify-content: space-evenly;
-    align-items: center;
-    height: 40vh;
+    gap: 1rem;
+
     h2 {
-        font-size: 1.85rem;
+        font-size: 1.8rem;
+        margin: 0;
     }
+
     h3 {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
         font-weight: 400;
         color: #278733;
-    }
-    .paragrafo {
-        text-align: center;
-        width: 80%;
-    }
-}
-address {
-    // border: solid red;
-    display: flex;
-    justify-content: space-between;
-    width: 60%;
-    p {
-        font-size: 0.85rem;
+        margin: 0;
     }
 }
 
-.listInteresses {
-    display: flex;
-    width: 70%;
-    justify-content: space-evenly;
+/* BIO */
+.bio {
+    max-width: 520px;
+    line-height: 1.6;
+}
 
-    li{
+/* META */
+.meta {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* TAGS */
+.tags {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+
+    li {
         color: #278733;
-        font-size: 0.83rem;
+        font-size: 0.8rem;
         font-weight: 500;
 
-        background-color: #D4E7D6;
-        padding: 0.8rem;
+        background-color: #d4e7d6;
+        padding: 0.5rem 0.9rem;
         border-radius: 10px;
+    }
+}
 
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .info {
+        align-items: center;
+    }
+
+    .bio {
+        max-width: 100%;
+    }
+
+    .meta {
+        justify-content: center;
     }
 }

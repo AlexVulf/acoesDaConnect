@@ -1,25 +1,47 @@
-.navBar{
+.navBar {
     display: flex;
-    justify-content: space-around;
     align-items: center;
-    background-color: #205691;
-    height: 15vh;
+    justify-content: space-between;
 
-    ul {
-        display: flex;
-        justify-content: space-between;
-        width: 60%;
-    }
+    padding: 0 3rem;
+    height: 72px;
+
+    background-color: #205691;
+}
+
+/* LOGO */
+.logo img {
+    height: 40px;
+    width: auto;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 
     a {
-        color: #ffffff;
-        font-size: 1,75rem;
+        color: #fff;
+        text-decoration: none;
+        font-size: 1rem;
+        font-weight: 500;
     }
+}
 
+/* PERFIL */
+.profile img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 3px solid #00aaff;
+    object-fit: cover;
+}
 
-    .imgPerfil {
-        width: 10vh;
-        border-radius: 100%;
-        border: solid #00AAFF 5px;
+@media (max-width: 768px) {
+    .menu {
+        display: none;
     }
 }

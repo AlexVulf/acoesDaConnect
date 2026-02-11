@@ -67,7 +67,7 @@ function AcoesDaConect() {
                     cards.map((item) => (
                         <article className={styles.cardsdeacoes} key={item.id}>
                             <img src={item.img} alt="" />
-                            <h2>{item.titulo}</h2>
+                            <h3>{item.titulo}</h3>
                             <p>{item.informacao}</p>
                             <button>{item.botao}</button>
                         </article>
